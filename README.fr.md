@@ -2,7 +2,10 @@
 
 <img src="assets/header-fr.svg" width="100%" alt="BUILDAI TODAY, Mohamed-Zayim, agents IA, Paris"/>
 
-**Je construis des agents IA · étudiant en informatique à Paris (L3 · admis à 42 Paris)**
+**Mohamed-Zayim Ahamada Soilihi** · L3 informatique (université d'Évry Paris-Saclay) et étudiant à 42 Paris<br/>
+**Je construis** des agents IA et des applis web, surtout avec Claude Code.<br/>
+**Je lance** à Paris la communauté Gen Z qui construit avec l'IA, même sans savoir coder.<br/>
+**Je cherche** un stage de L3 de 3 mois, payé, à partir de mi-avril 2027.
 
 <a href="README.md"><img src="assets/btn-en.svg" height="44" alt="Read in English"/></a>
 
@@ -14,15 +17,19 @@
 
 <img src="assets/divider.svg" width="100%"/>
 
-## 👋 Qui je suis
+## 🚀 Ce que j'ai construit
 
-Longtemps, je savais ce que je voulais construire, mais je n'agissais pas. Le jour où je me suis lancé, mon premier agent vocal refusait de marcher, encore et encore. Puis un post LinkedIn m'a fait découvrir OpenCode, et le même agent a enfin parlé. Depuis, j'en suis convaincu : **l'IA est accessible à tous, avec la bonne méthode et les bons outils.**
+| Projet | Ce que c'est | Comment c'est fait |
+|---|---|---|
+| [**Parle à Perseverance**](https://github.com/Zlarien/talk-to-perseverance)<br/>[essayer](https://talk-to-perseverance.vercel.app) | Le rover de la NASA dans le navigateur : il répond à voix haute, se démonte en 17 pièces et se pose dans ton salon en réalité augmentée (Android). | Avec Claude Code |
+| [**Piscine 42 Paris**](https://github.com/Zlarien/42ParisPiscineAout2026) | 26 jours sur 26 à écrire du C et du shell. Examen final : 87/100 en 8 heures. | Examen final sans IA ni Internet |
+| [**Nuit de l'Info 2026**](https://github.com/Zlarien/nuitinfo-2026)<br/>[essayer](https://nuitinfo-2026.vercel.app) | Une appli web pour surfeurs. Ma part : le choix du sujet, l'interface, le contrat d'API, la mise en ligne (mode démo). | À sept, en une nuit |
+| [**L'équipe**](https://github.com/Zlarien/equipe-claude-code) | 17 skills Claude Code en français pour freelances et chercheurs d'emploi : un chiffre ou une date a besoin d'une source. | Avec Claude Code |
+| [**CS2Trade**](https://github.com/Zlarien/CS2Trade) | Garder, vendre ou échanger chaque objet de CS2, par le calcul. FastAPI, PostgreSQL, Redis, React, 104 tests. | Mon idée, codée avec Claude Code |
+| [**OwnAI**](https://github.com/Zlarien/OwnAI) | Un petit GPT, son tokenizer et un moteur de recherche en NumPy : 1 055 488 paramètres, 104 tests. | Avec Claude Code |
+| [**AURA**](https://github.com/Zlarien/aura-fashion-ai) | Un copilote vocal pour showrooms de mode : 7 agents, dont 4 dans la cascade principale. Prototype, jamais déployé. | Hackathon solo de 48 h, avec un agent de code |
 
-<img src="assets/divider.svg" width="100%"/>
-
-## 🧭 Le chemin jusqu'ici
-
-<img src="assets/timeline-fr.svg" width="100%" alt="Chronologie : AURA, OwnAI, Piscine 42 Paris, admis à 42, NEXUS, je construis Bunny"/>
+Le premier projet de mon cousin de 12 ans, fait avec Claude Code : [QuestLoop](https://github.com/Zlarien/questloop).
 
 <img src="assets/divider.svg" width="100%"/>
 
@@ -37,27 +44,15 @@ Un coach compagnon IA pour le sport et la santé, en forme de lapin qui grandit 
 
 <img src="assets/divider.svg" width="100%"/>
 
-## 🚀 Ce que j'ai construit
+## 👋 Qui je suis
 
-<div align="center">
+Longtemps, je savais ce que je voulais construire, mais je n'agissais pas. Le jour où je me suis lancé, mon premier agent vocal refusait de marcher, encore et encore. Puis un post LinkedIn m'a fait découvrir OpenCode, et le même agent a enfin parlé. Depuis, j'en suis convaincu : **l'IA est accessible à tous, avec la bonne méthode et les bons outils.**
 
-<a href="https://github.com/Zlarien/OwnAI"><img src="assets/card-ownai.svg" width="49%" alt="OwnAI"/></a>
-<a href="https://github.com/Zlarien/buildaitoday-dashboard"><img src="assets/card-nexus.svg" width="49%" alt="NEXUS"/></a>
-<a href="https://github.com/Zlarien/aura-fashion-ai"><img src="assets/card-aura.svg" width="49%" alt="AURA"/></a>
-<a href="https://github.com/Zlarien/universal-voice-agent"><img src="assets/card-voice.svg" width="49%" alt="Agent vocal"/></a>
-<a href="https://github.com/Zlarien/42ParisPiscineAout2026"><img src="assets/card-piscine.svg" width="49%" alt="Piscine 42"/></a>
-<a href="https://github.com/Zlarien/questloop"><img src="assets/card-questloop.svg" width="49%" alt="QuestLoop"/></a>
+<img src="assets/divider.svg" width="100%"/>
 
-</div>
+## 🧭 Le chemin jusqu'ici
 
-| Projet | En une ligne honnête |
-|---|---|
-| **OwnAI** | Un GPT et son tokenizer BPE recodés de zéro en NumPy : 1 055 488 paramètres, 84 tests. |
-| **NEXUS** | Un runtime d'agents en FastAPI, 692 tests verts. Tourne en local, jamais déployé. |
-| **AURA** | Hackathon de 48 h, seul : un copilote vocal pour showrooms de mode, 7 agents dont 4 dans la cascade principale. Prototype, jamais déployé. |
-| **Agent vocal** | Parler à n'importe quel personnage : Deepgram, GPT-4o-mini, ElevenLabs, Gradio. |
-| **Piscine 42** | 26 jours sur 26 à écrire du C à la main, examen final à 87/100 en 8 heures. |
-| **QuestLoop** | Le premier projet de mon cousin de 12 ans, fait avec Claude Code. |
+<img src="assets/timeline-fr.svg" width="100%" alt="Chronologie : AURA, OwnAI, Piscine 42 Paris, admis à 42 Paris, NEXUS, Nuit de l'Info, maintenant la communauté Gen Z et Bunny"/>
 
 <img src="assets/divider.svg" width="100%"/>
 
@@ -74,7 +69,7 @@ Un coach compagnon IA pour le sport et la santé, en forme de lapin qui grandit 
 
 <div align="center">
 
-### 🤝 Tu veux construire avec moi, ou tu cherches un stagiaire en informatique pour avril 2027 ?
+### 🤝 Un stage à proposer à partir de mi-avril 2027, ou un projet à construire ?
 
 **mohamed@buildaitoday.dev** · [buildaitoday.dev](https://buildaitoday.dev)
 
